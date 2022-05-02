@@ -1,6 +1,8 @@
 # Custom / per-player
 
-### RemoveVendingMachines(playerid);
+### RemoveVendingMachines
+`RemoveVendingMachines(playerid);`
+
 Remove and disable all vending machines.
 
 **Example**
@@ -14,7 +16,9 @@ ___
 
 # Verification Functions
 
-### is_integer(const number[]);
+### is_integer
+`is_integer(const number[]);`
+
 Check if value is integer (work with negative numbers).
 
 **Example**
@@ -26,7 +30,9 @@ print(num); // 0 - false | 1 - true
 
 ___
 
-### is_float(const number[]);
+### is_float
+`is_float(const number[]);`
+
 Check if value is float (work with negative numbers).
 
 **Example**
@@ -40,7 +46,9 @@ ____
 
 # Easy-way Functions
 
-### inline_format(const format[], params[]);
+### inline_format
+`inline_format(const format[], params[]);`
+
 Same as `format()` function, but you can use inline (support up to 6 parameters).
 
 **Example**
@@ -52,7 +60,9 @@ ___
 
 # Get Functions
 
-### GetVehicleSeatsInfo(vehicleid, &driver, &passager, &left_backseat, &right_backseat);
+### GetVehicleSeatsInfo
+`GetVehicleSeatsInfo(vehicleid, &driver, &passager, &left_backseat, &right_backseat);`
+
 Get information on vehicles seats, if they are occupied or not.
 
 **Example**
@@ -64,7 +74,9 @@ GetVehicleSeatsInfo(playervehicle, ds, ps, lbs, rbs);
 
 ___
 
-### GetXYInFrontOfCordinate(Float:x, Float:y, Float:r, distance, &Float:return_x, &Float:return_y);
+### GetXYInFrontOfCordinate
+`GetXYInFrontOfCordinate(Float:x, Float:y, Float:r, distance, &Float:return_x, &Float:return_y);`
+
 Get a cordinate and calculates based on distance a new X, Y in front of her.
 
 **Example**
@@ -75,7 +87,9 @@ GetXYInFrontOfCordinate(1.0, 1.0, 1.0, 2.0, ret_x, ret_y);
 
 ___
 
-### GetXYInFrontOfPlayer(playerid, distance, &Float:return_x, &Float:return_y);
+### GetXYInFrontOfPlayer
+`GetXYInFrontOfPlayer(playerid, distance, &Float:return_x, &Float:return_y);`
+
 Get player's position and calculates based on distance a new X, Y in front of him.
 
 **Example**
@@ -88,7 +102,9 @@ ___
 
 # Synced Functions
 
-### PlayerPlayAnimWithPlayer(playerid, targetid, anim_lib, anim_name, anim_time, bool:InFront = true);
+### PlayerPlayAnimWithPlayer
+`PlayerPlayAnimWithPlayer(playerid, targetid, anim_lib, anim_name, anim_time, bool:InFront = true);`
+
 Makes a player A animates simultaneously with player B, allow to put player A face to face with player B (facilitates with interactions, like kiss, hug, etc).
 
 **Example**
