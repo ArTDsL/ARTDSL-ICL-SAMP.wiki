@@ -111,3 +111,21 @@ Makes a player A animates simultaneously with player B, allow to put player A fa
 ```pawn
 PlayerPlayAnimWithPlayer(playerid, targetid, "GANGS", "HNDSHKAA", 4000, true);
 ```
+
+___
+
+# Other Functions
+
+### ClearChat
+`ClearChat();`
+
+Clear server chat.
+
+**Example**
+```pawn
+//command using Pawn.CMD example.
+cmd:clearchat(playerid, params[]){
+    ClearChat();
+    return 1;
+}
+```
