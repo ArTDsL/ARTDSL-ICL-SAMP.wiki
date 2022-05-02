@@ -5,7 +5,7 @@ Wellcome to ARTDSL INCLUDE LIB Wiki's page.
 Choose a topic to continue...
 ___
 
-- [Functions]()
+- [Functions](https://github.com/ArTDsL/ARTDSL-ICL-SAMP/wiki/Functions)
 - [Callbacks]()
 - [Fixes]()
 - [Plugins]()
