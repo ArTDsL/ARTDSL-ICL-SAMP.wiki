@@ -1,6 +1,6 @@
 # Easy-way Definitions
 
-### PFWD::TimerFunction
+### PFWD::Public_Forward
 `PFWD::Function_Name(){ ... }`
 
 Use PFWD(*Public Forward*) to auto public and forward a function.
