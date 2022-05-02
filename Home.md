@@ -6,6 +6,7 @@ Choose a topic to continue...
 ___
 
 - [Functions](https://github.com/ArTDsL/ARTDSL-ICL-SAMP/wiki/Functions)
+- [Definitions](https://github.com/ArTDsL/ARTDSL-ICL-SAMP/wiki/Definitions)
 - [Callbacks]()
 - [Fixes]()
 - [Plugins]()
