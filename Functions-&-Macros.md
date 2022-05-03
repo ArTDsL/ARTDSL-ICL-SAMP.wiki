@@ -1,5 +1,7 @@
 Ⓜ️: Macro | 🇫: Function
 
+###### What is a Macro? What is the difference between a macro and a function? [Click here](https://github.com/ArTDsL/ARTDSL-ICL-SAMP/wiki/Informations#what-is-a-macro-what-is-the-difference-between-a-macro-and-a-function) to know more...
+
 # Custom / per-player
 
 ### RemoveVendingMachines (🇫)
