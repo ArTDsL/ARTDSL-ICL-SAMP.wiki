@@ -16,7 +16,20 @@ public OnPlayerSpawn(playerid){
 
 ___
 
-# Verification Functions
+### GetXYInFrontOfPlayer (🇫)
+`GetXYInFrontOfPlayer(playerid, distance, &Float:return_x, &Float:return_y);`
+
+Get player's position and calculates based on distance a new X, Y in front of him.
+
+**Example**
+```pawn
+new Float:player_ret_x, Float:player_ret_y;
+GetXYInFrontOfPlayer(playerid, 2.0, player_ret_x, player_ret_y);
+```
+
+___
+
+# Verification
 
 ### is_integer (🇫)
 `is_integer(const number[]);`
@@ -62,7 +75,34 @@ if(is_null(receive_parameter)){
 
 ___
 
-# Easy-way Functions
+# Easy-way
+
+___
+
+### PFWD::Public_Forward (Ⓜ️)
+`PFWD::Function_Name(){ ... }`
+
+Use PFWD(*Public Forward*) to auto public and forward a function.
+
+**Example**
+```pawn
+//...
+new normal_exp = 10;
+new bonus_exp = 15;
+new player_exp[MAX_PLAYERS] = 100;
+new vip[MAX_PLAYERS];
+function_timer(playerid){
+    if(vip[playerid] == 1){
+        SetTimerEx("receive_timer", 20000, true, "d", playerid);
+    }
+}
+PFWD::receive_timer(playerid){
+    player_exp[playerid] += (normal_xp + bonus_exp);
+}
+```
+
+___
+
 
 ### inline_format (Ⓜ️)
 `inline_format(const format[], {Float,_}:...);`
@@ -101,19 +141,6 @@ Get a cordinate and calculates based on distance a new X, Y in front of her.
 ```pawn
 new Float:ret_x, Float:ret_y;
 GetXYInFrontOfCordinate(1.0, 1.0, 1.0, 2.0, ret_x, ret_y);
-```
-
-___
-
-### GetXYInFrontOfPlayer (🇫)
-`GetXYInFrontOfPlayer(playerid, distance, &Float:return_x, &Float:return_y);`
-
-Get player's position and calculates based on distance a new X, Y in front of him.
-
-**Example**
-```pawn
-new Float:player_ret_x, Float:player_ret_y;
-GetXYInFrontOfPlayer(playerid, 2.0, player_ret_x, player_ret_y);
 ```
 
 ___
